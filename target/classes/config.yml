@@ -1,0 +1,16 @@
+# EpicBeheading 配置文件
+
+# 头颅掉落几率 (默认: 0.05 = 5%)
+drop-chance: 0.05
+
+# 标题设置
+title: "&c&l斩首"
+subtitle: "&e&l玩家的头颅已放入背包"
+
+# 头颅 lore 设置
+lore:
+  line1: "&d✦ &a%player% &6的头颅"
+  line2: "&a✧ &7击杀玩家获得"
+
+# 语言设置 (en, zh_cn)
+language: "zh_cn"

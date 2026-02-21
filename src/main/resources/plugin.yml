@@ -1,0 +1,18 @@
+name: EpicBeheading
+main: com.epicbeheading.EpicBeheading
+version: 1.0.0
+authors: [Kobayashi, Linchangqing]
+website: https://blog.187322.xyz/
+description: A Minecraft plugin that allows players to get player heads with a chance when killing other players
+api-version: 1.19
+
+commands:
+  epicbeheading:
+    description: Main command for EpicBeheading plugin
+    usage: /<command> reload
+    aliases: [ebh]
+
+permissions:
+  epicbeheading.reload:
+    description: Allows reloading the plugin configuration
+    default: op

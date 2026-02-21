@@ -1,0 +1,20 @@
+# English language file for EpicBeheading
+
+# Title messages
+title: "&c&lBEHEADED"
+subtitle: "&e&lPlayer's head has been added to your inventory"
+
+# Lore messages
+lore:
+  line1: "&d✦ &a%player%&6's Head"
+  line2: "&a✧ &7Obtained by killing a player"
+
+# Command messages
+commands:
+  reload:
+    success: "&aConfiguration reloaded successfully!"
+    no_permission: "&cYou don't have permission to reload the configuration!"
+
+# Error messages
+errors:
+  no_permission: "&cYou don't have permission to use this command!"
